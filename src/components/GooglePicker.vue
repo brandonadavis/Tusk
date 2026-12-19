@@ -55,7 +55,7 @@ export default {
         <b>Google Drive support has updated!</b> You can now grant Tusk access to each keepass file.
         <br />Having problems?
         <b
-          ><a href="https://github.com/subdavis/Tusk/wiki/Troubleshooting#google-drive-issues"
+          ><a href="https://github.com/brandonadavis/Tusk/wiki/Troubleshooting#google-drive-issues"
             >Read the troubleshooting guide.</a
           ></b
         >
@@ -68,7 +68,7 @@ export default {
       v-show="pickerOpen"
       id="pickerFrame"
       style="width: 100%; height: 480px; border: 4px solid gray"
-      src="https://subdavis.com/Tusk/sandbox-picker.html"
+      src="https://brandonadavis.com/Tusk/sandbox-picker.html"
     />
   </div>
 </template>

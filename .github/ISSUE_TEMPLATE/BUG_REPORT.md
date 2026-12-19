@@ -9,7 +9,7 @@ about: If something isn't working as expected 🤔.
 ### Steps to reproduce - current behaviour
 
 <!-- 
-  First, read https://github.com/subdavis/Tusk/wiki/Troubleshooting 
+  First, read https://github.com/brandonadavis/Tusk/wiki/Troubleshooting 
   
   If this issue is a bug, please explain what steps you took 
   and how to reproduce your issue.

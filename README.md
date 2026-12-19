@@ -6,7 +6,7 @@
 
 ## 🧟 Back from the dead 🧟
 
-[Read the release notes](https://github.com/subdavis/Tusk/releases/tag/v2024.8.2) and stay tuned for more updates!
+[Read the release notes](https://github.com/brandonadavis/Tusk/releases/tag/v2024.8.2) and stay tuned for more updates!
 
 ## Installation
 
@@ -18,16 +18,16 @@
 
 This section provides how-to instructions for various features of Tusk.
 
-- [WebDAV Support](https://github.com/subdavis/Tusk/wiki/WebDAV-Support) - Support for WebDAV file servers.
-- [Custom Fields](https://github.com/subdavis/Tusk/wiki/Custom-Fields) - list of custom fields that Tusk supports.
-- [Warnings and Errors](https://github.com/subdavis/Tusk/wiki/Warnings-and-Errors) - An explanation of the messages you may encounter.
+- [WebDAV Support](https://github.com/brandonadavis/Tusk/wiki/WebDAV-Support) - Support for WebDAV file servers.
+- [Custom Fields](https://github.com/brandonadavis/Tusk/wiki/Custom-Fields) - list of custom fields that Tusk supports.
+- [Warnings and Errors](https://github.com/brandonadavis/Tusk/wiki/Warnings-and-Errors) - An explanation of the messages you may encounter.
 
 #### How it works: Implementation Details
 
 This section provides in-depth information about how tusk works under the hood. We aim to provide better transparency and give users peace-of-mind. Tusk may not be perfect, but it's better than proprietary black-box applications that hide design flaws from the community.
 
-- [Credential Cache Memory](https://github.com/subdavis/Tusk/wiki/Credential-Cache-Memory) - How Tusk can optionally keep your master password cached.
-- [Sensitive Data](https://github.com/subdavis/Tusk/wiki/Sensitive-Data) - How Tusk handles sensitive data like KeePass databases and keyfiles.
+- [Credential Cache Memory](https://github.com/brandonadavis/Tusk/wiki/Credential-Cache-Memory) - How Tusk can optionally keep your master password cached.
+- [Sensitive Data](https://github.com/brandonadavis/Tusk/wiki/Sensitive-Data) - How Tusk handles sensitive data like KeePass databases and keyfiles.
 
 ## Build Setup
 

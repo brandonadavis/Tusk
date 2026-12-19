@@ -134,7 +134,7 @@ export default {
       <div class="warn pill">
         <p>
           <b>Wait! </b>Did you read the
-          <a href="https://github.com/subdavis/Tusk/wiki/WebDAV-Support">best practices guide</a>?
+          <a href="https://github.com/brandonadavis/Tusk/wiki/WebDAV-Support">best practices guide</a>?
           Do that first!
         </p>
       </div>

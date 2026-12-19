@@ -57,7 +57,7 @@ export default {
         <a href="https://addons.mozilla.org/en-US/firefox/addon/keepass-tusk/"
           >firefox addon store</a
         >. If you find a problem or are dissatisfied, please instead open an issue on the
-        <a href="https://github.com/suBDavis/Tusk/issues">issue tracker</a> so we can make Tusk
+        <a href="https://github.com/brandonadavis/Tusk/issues">issue tracker</a> so we can make Tusk
         better.
       </p>
     </div>
