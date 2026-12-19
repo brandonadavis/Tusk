@@ -56,7 +56,7 @@ function Links() {
 
   function openHomepage() {
     chrome.tabs.create({
-      url: 'https://brandonadavis.com/Tusk',
+      url: 'https://tusk.radch.net',
     });
   }
 

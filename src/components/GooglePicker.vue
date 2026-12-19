@@ -68,7 +68,7 @@ export default {
       v-show="pickerOpen"
       id="pickerFrame"
       style="width: 100%; height: 480px; border: 4px solid gray"
-      src="https://brandonadavis.com/Tusk/sandbox-picker.html"
+      src="https://tusk.radch.net/sandbox-picker.html"
     />
   </div>
 </template>
