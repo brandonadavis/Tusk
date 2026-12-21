@@ -95,3 +95,6 @@ extension/manifest.json
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Cloudflare Wrangler local state
+.wrangler/

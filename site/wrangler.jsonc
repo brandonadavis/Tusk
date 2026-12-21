@@ -1,0 +1,16 @@
+{
+  // Static marketing site + Google Drive picker sandbox for Tusk.
+  // Deploy: npx wrangler deploy --config site/wrangler.jsonc
+  "name": "tusk-site",
+  "main": "./src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Serve exact paths (no .html redirects): the extension loads /sandbox-picker.html verbatim.
+    "html_handling": "none",
+    // "/" -> index.html; every other path is served directly from assets.
+    "run_worker_first": ["/"]
+  },
+  "routes": [{ "pattern": "tusk.radch.net", "custom_domain": true }]
+}
