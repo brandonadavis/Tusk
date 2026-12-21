@@ -12,7 +12,7 @@ function Settings(secureCache) {
 
   // upgrade old settings.  Called on install.
   exports.upgrade = function () {
-    // Patch https://subdavis.com/blog/jekyll/update/2017/01/02/ckp-security-flaw.html
+    // Patch https://brandonadavis.com/blog/jekyll/update/2017/01/02/ckp-security-flaw.html
     exports.getSetDatabaseUsages().then((usages) => {
       let keys = Object.keys(usages);
       keys.forEach((k) => {
