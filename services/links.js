@@ -56,7 +56,7 @@ function Links() {
 
   function openHomepage() {
     chrome.tabs.create({
-      url: 'https://tusk.radch.net',
+      url: 'https://tusk.moonfolk.org',
     });
   }
 

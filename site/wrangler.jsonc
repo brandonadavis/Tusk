@@ -12,5 +12,5 @@
     // "/" -> index.html; every other path is served directly from assets.
     "run_worker_first": ["/"]
   },
-  "routes": [{ "pattern": "tusk.radch.net", "custom_domain": true }]
+  "routes": [{ "pattern": "tusk.moonfolk.org", "custom_domain": true }]
 }
